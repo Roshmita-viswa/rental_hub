@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "RafyLr8Ns0vE2EAOil7z_"
+uri = "file://attached_assets/vehicles/hero.png"
+type = "image"
+title = "City street with cars"
+
+[[generated]]
+id = "0xK9boVwMGeyBmGX-lp7-"
+uri = "file://attached_assets/vehicles/car-1.png"
+type = "image"
+title = "Sleek black sports car"
+
+[[generated]]
+id = "BZFSwiTpk_RA5bcCYL7FV"
+uri = "file://attached_assets/vehicles/car-2.png"
+type = "image"
+title = "Modern white electric SUV"
+
+[[generated]]
+id = "dCwCEgK2IFauHWdf5Y3Y7"
+uri = "file://attached_assets/vehicles/bike-1.png"
+type = "image"
+title = "Sport motorcycle"
+
+[[generated]]
+id = "7o8lIo8nRhhzNgxsqOfjn"
+uri = "file://attached_assets/vehicles/bike-2.png"
+type = "image"
+title = "Cruiser motorcycle"
+
+[[generated]]
+id = "6h3hCGG7VDImN-37SzeJx"
+uri = "file://attached_assets/vehicles/scooter-1.png"
+type = "image"
+title = "Electric kick scooter"
+
+[[generated]]
+id = "pYS46tjDldEs7KO9jp5-C"
+uri = "file://attached_assets/vehicles/scooter-2.png"
+type = "image"
+title = "City moped scooter"
